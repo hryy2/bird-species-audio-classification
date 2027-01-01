@@ -51,7 +51,7 @@ A few findings from the experiments:
 
 ## Run it
 
-`Project3.ipynb` was written to run in a Kaggle notebook with the competition dataset attached. Feature extraction took about 20 minutes. To run the notebook in another environment, update `BASE_DIR` near the top of the notebook to point to the data directory.
+`bird-audio-classification.ipynb` was written to run in a Kaggle notebook with the competition dataset attached. Feature extraction took about 20 minutes. To run the notebook in another environment, update `BASE_DIR` near the top of the notebook to point to the data directory.
 
 ## Background
 
